@@ -1,0 +1,55 @@
+{
+  "status": "experimental historical snapshot; not live prices",
+  "source": "https://rebuya.com/data/",
+  "attribution": "Rebuya computed price figures; source model-level check dates are listed with each observation.",
+  "rights_note": "Rebuya permits quoting and reusing its computed price figures and requests a source link and data-as-of date. It does not specify a standard open license for all fields or expressly address perpetual bulk redistribution or third-party feed terms.",
+  "method": "Curated model entries, lowest listed USD price before tax and shipping. Model check time is not verified as the time of the specific lowest offer; seller unknown. Single condition label per snapshot. No interpolation.",
+  "snapshots": {
+    "2f9defb78001394a9a3c56299f192e8dbe61c366e865861226a1d3073ab78f61": {
+      "ingested_at": "2026-11-28T03:10:11.035262Z"
+    },
+    "0b1382e3b7f78f247fc7c1a2e4dd5b81dcc45ce37eb7906c4f932f8172a74ea1": {
+      "ingested_at": "2026-11-28T03:10:11.275251Z"
+    }
+  },
+  "products": [
+    {
+      "brand": "Dell",
+      "model": "P2425HE",
+      "source_page": "https://rebuya.com/monitors/dell-p-dell-wkhjy-p2425he-238-led-monitor-78250177/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-25T15:09:00Z",
+          "price_usd": 250.49,
+          "condition": "openbox",
+          "snapshot_sha256": "2f9defb78001394a9a3c56299f192e8dbe61c366e865861226a1d3073ab78f61"
+        },
+        {
+          "model_checked_at": "2026-11-26T02:34:00Z",
+          "price_usd": 250.97,
+          "condition": "openbox",
+          "snapshot_sha256": "0b1382e3b7f78f247fc7c1a2e4dd5b81dcc45ce37eb7906c4f932f8172a74ea1"
+        }
+      ]
+    },
+    {
+      "brand": "Dell",
+      "model": "U3225QE",
+      "source_page": "https://rebuya.com/monitors/dell-ultrasharp-dell-3pvpj-u3225qe-32-inches-4k-hdr-monitor-factory-c0aa66e2/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-25T15:09:00Z",
+          "price_usd": 714.49,
+          "condition": "refurb",
+          "snapshot_sha256": "2f9defb78001394a9a3c56299f192e8dbe61c366e865861226a1d3073ab78f61"
+        },
+        {
+          "model_checked_at": "2026-11-26T02:34:00Z",
+          "price_usd": 714.97,
+          "condition": "refurb",
+          "snapshot_sha256": "0b1382e3b7f78f247fc7c1a2e4dd5b81dcc45ce37eb7906c4f932f8172a74ea1"
+        }
+      ]
+    }
+  ]
+}
