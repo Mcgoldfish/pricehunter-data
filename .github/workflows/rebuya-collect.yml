@@ -1,0 +1,32 @@
+name: Collect Rebuya monitor snapshots
+on:
+  schedule:
+    - cron: '43 4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: pricify-archive
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download current model snapshot
+        run: curl --fail --silent --show-error --location --retry 2 --max-time 90 https://rebuya.com/data/models.csv -o "$RUNNER_TEMP/rebuya.csv"
+      - name: Validate and merge curated observations
+        env:
+          REBUYA_CSV: ${{ runner.temp }}/rebuya.csv
+          REBUYA_DB: experiments/rebuya/monitor-pilot.json
+        run: python3 experiments/rebuya/sync_online.py
+      - name: Commit validated observations
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add experiments/rebuya/monitor-pilot.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update curated Rebuya monitor history'
+            git push
+          fi
