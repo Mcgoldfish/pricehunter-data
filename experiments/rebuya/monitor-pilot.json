@@ -13,6 +13,9 @@
     },
     "3b8b05cb1322b2cb75b43ee374826776021e6c38ab16aa60064efd6529ddf0c7": {
       "ingested_at": "2026-11-28T06:16:48.973288Z"
+    },
+    "25befa957621f82efeb2282ea522c4c9a657808e1e2f36ccff2e74b8cb5eece4": {
+      "ingested_at": "2026-11-29T13:45:12.056041Z"
     }
   },
   "products": [
@@ -38,6 +41,12 @@
           "price_usd": 250.97,
           "condition": "openbox",
           "snapshot_sha256": "3b8b05cb1322b2cb75b43ee374826776021e6c38ab16aa60064efd6529ddf0c7"
+        },
+        {
+          "model_checked_at": "2026-11-29T07:15:00Z",
+          "price_usd": 250.97,
+          "condition": "openbox",
+          "snapshot_sha256": "25befa957621f82efeb2282ea522c4c9a657808e1e2f36ccff2e74b8cb5eece4"
         }
       ]
     },
@@ -63,6 +72,12 @@
           "price_usd": 685.97,
           "condition": "refurb",
           "snapshot_sha256": "3b8b05cb1322b2cb75b43ee374826776021e6c38ab16aa60064efd6529ddf0c7"
+        },
+        {
+          "model_checked_at": "2026-11-29T07:15:00Z",
+          "price_usd": 685.97,
+          "condition": "refurb",
+          "snapshot_sha256": "25befa957621f82efeb2282ea522c4c9a657808e1e2f36ccff2e74b8cb5eece4"
         }
       ]
     }
