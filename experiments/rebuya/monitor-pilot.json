@@ -16,6 +16,9 @@
     },
     "25befa957621f82efeb2282ea522c4c9a657808e1e2f36ccff2e74b8cb5eece4": {
       "ingested_at": "2026-11-29T13:45:12.056041Z"
+    },
+    "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9": {
+      "ingested_at": "2026-11-30T00:24:21.025947Z"
     }
   },
   "products": [
@@ -47,6 +50,12 @@
           "price_usd": 250.97,
           "condition": "openbox",
           "snapshot_sha256": "25befa957621f82efeb2282ea522c4c9a657808e1e2f36ccff2e74b8cb5eece4"
+        },
+        {
+          "model_checked_at": "2026-11-29T20:41:00Z",
+          "price_usd": 250.97,
+          "condition": "openbox",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
         }
       ]
     },
@@ -78,6 +87,1286 @@
           "price_usd": 685.97,
           "condition": "refurb",
           "snapshot_sha256": "25befa957621f82efeb2282ea522c4c9a657808e1e2f36ccff2e74b8cb5eece4"
+        },
+        {
+          "model_checked_at": "2026-11-29T20:41:00Z",
+          "price_usd": 685.97,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Acer",
+      "model": "Acer KA240Y bi 23.8-inch FHD FreeSync Monitor",
+      "source_page": "https://rebuya.com/monitors/acer-ka240y-bi-238-inch-fhd-freesync-monitor-5b9ba25d/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T20:58:00Z",
+          "price_usd": 101.97,
+          "condition": "openbox",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Alienware",
+      "model": "Alienware AW2725DF OLED Gaming Monitor",
+      "source_page": "https://rebuya.com/monitors/alienware-aw2725df-oled-gaming-monitor-267-inch-318a65ca/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T16:29:00Z",
+          "price_usd": 563.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Apple",
+      "model": "Apple Studio Display",
+      "source_page": "https://rebuya.com/monitors/refurbished-apple-studio-display-nano-texture-glass-tilt-adjustable-stand-208b6e04/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T14:37:00Z",
+          "price_usd": 1489.0,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "ASUS",
+      "model": "ASUS 15.6\" FHD USB Portable Monitor",
+      "source_page": "https://rebuya.com/monitors/asus-156-fhd-usb-portable-monitor-169-14ms-6001-contrast-mb169b-a0ee0552/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T16:48:00Z",
+          "price_usd": 60.48,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Barco",
+      "model": "Barco K9602994 MDNC-3421 LED Monitor",
+      "source_page": "https://rebuya.com/monitors/barco-k9602994-mdnc-3421-led-monitor-f3c22d37/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T20:58:00Z",
+          "price_usd": 3483.97,
+          "condition": "openbox",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Dell",
+      "model": "Dell 23.8\" FHD LED Monitor",
+      "source_page": "https://rebuya.com/monitors/dell-238-fhd-led-monitor-169-5ms-15001-contrast-dell-p2425h-d495e745/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T16:48:00Z",
+          "price_usd": 157.98,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Elo",
+      "model": "Elo E324341 1002L 10.1-inch LED Monitor",
+      "source_page": "https://rebuya.com/monitors/elo-e324341-1002l-101-inch-led-monitor-f872ad11/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T20:58:00Z",
+          "price_usd": 137.49,
+          "condition": "openbox",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Elo Touch",
+      "model": "Elo Touch 2702L E126483 27 inch Full HD LED Monitor",
+      "source_page": "https://rebuya.com/monitors/elo-touch-2702l-e126483-27-inches-full-hd-led-monitor-daec3c86/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T20:58:00Z",
+          "price_usd": 691.97,
+          "condition": "openbox",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Hewlett Packard",
+      "model": "Hewlett Packard 524pn Series 5 Pro 24\" WUXGA IPS Monitor",
+      "source_page": "https://rebuya.com/monitors/hewlett-packard-524pn-series-5-pro-24-wuxga-ips-monitor-black-9d9a7aar-20f23c3c/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:59:00Z",
+          "price_usd": 161.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "HP",
+      "model": "HP E22 G4 21.5\" FHD LCD Monitor",
+      "source_page": "https://rebuya.com/monitors/hp-e22-g4-215-fhd-lcd-monitor-169-5ms-10001-contrast-9vh72aaaba-2ff3591c/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T16:48:00Z",
+          "price_usd": 109.98,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Lenovo",
+      "model": "Lenovo S22e-20 21.5\" Full HD 1080p Monitor",
+      "source_page": "https://rebuya.com/monitors/lenovo-s22e-20-215-full-hd-1080p-monitor-hdmi-75hz-ultra-slim-bezels-a24238ca/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T20:58:00Z",
+          "price_usd": 99.0,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "LG",
+      "model": "LG 24BP750C-B 24 inch Full HD Monitor",
+      "source_page": "https://rebuya.com/monitors/lg-24bp750c-b-24-inches-full-hd-monitor-551f0201/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T20:58:00Z",
+          "price_usd": 140.49,
+          "condition": "openbox",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Mobile Pixels",
+      "model": "Mobile Pixels 13.3\" Trio Portable Monitor",
+      "source_page": "https://rebuya.com/monitors/mobile-pixels-133-trio-portable-monitor-triple-monitor-certified-6db7dfec/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:45:00Z",
+          "price_usd": 199.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "MSI",
+      "model": "MSI OPTIX-G274 27 inch LCD Gaming Monitor",
+      "source_page": "https://rebuya.com/monitors/msi-optix-g274-27-inches-lcd-gaming-monitor-321312ad/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T20:58:00Z",
+          "price_usd": 162.97,
+          "condition": "openbox",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Panasonic",
+      "model": "Panasonic PLCD15V 15 inch LCD Security Monitor",
+      "source_page": "https://rebuya.com/monitors/panasonic-plcd15v-15-inches-lcd-security-monitor-with-remote-control-c398d297/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T20:41:00Z",
+          "price_usd": 84.49,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Philips",
+      "model": "Philips 27\" Ambi-Glow 1920 x 1080 60Hz Monitor",
+      "source_page": "https://rebuya.com/monitors/philips-27-ambi-glow-1920-x-1080-60hz-monitor-certified-f1bbc63b/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:45:00Z",
+          "price_usd": 88.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Samsung",
+      "model": "Samsung 24\" Thin Bezel Monitor 1920 X 1080 75Hz",
+      "source_page": "https://rebuya.com/monitors/samsung-24-thin-bezel-monitor-1920-x-1080-75hz-certified-4c3760c8/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:45:00Z",
+          "price_usd": 69.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "ViewSonic",
+      "model": "ViewSonic 105\" UHD 5K 21:9 Touchscreen Commercial Monitor",
+      "source_page": "https://rebuya.com/monitors/viewsonic-105-uhd-5k-219-touchscreen-commercial-monitor-certified-ed7d20b4/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:45:00Z",
+          "price_usd": 4499.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Acer",
+      "model": "Acer UM.IV6AA.A02 20 inch HD+ Widescreen LCD Monitor",
+      "source_page": "https://rebuya.com/monitors/acer-umiv6aaa02-20-inches-hd-widescreen-lcd-monitor-a6843b8f/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T20:58:00Z",
+          "price_usd": 88.97,
+          "condition": "openbox",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Apple",
+      "model": "Apple Studio Display",
+      "source_page": "https://rebuya.com/monitors/refurbished-apple-studio-display-nano-texture-glass-tilt-and-height-adjustable-stand-9ecea582/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T14:37:00Z",
+          "price_usd": 1829.0,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "ASUS",
+      "model": "ASUS 27\" QHD IPS 0.3ms 165Hz FreeSync ELMB Gaming Monitor",
+      "source_page": "https://rebuya.com/monitors/asus-27-qhd-ips-03ms-165hz-freesync-elmb-gaming-monitor-black-vg27aqe5a-1acc6f1e/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:05:00Z",
+          "price_usd": 129.99,
+          "condition": "openbox",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Dell",
+      "model": "Dell 23.8\" FHD USB-C Hub LED Monitor",
+      "source_page": "https://rebuya.com/monitors/dell-238-fhd-usb-c-hub-led-monitor-169-5ms-10001-contrast-dell-p2424ht-2b4950e8/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T16:48:00Z",
+          "price_usd": 349.2,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "HP",
+      "model": "HP E22 G5 21.5\" Monitor",
+      "source_page": "https://rebuya.com/monitors/hp-e22-g5-215-monitor-2eb6ecd9/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T16:29:00Z",
+          "price_usd": 154.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Lenovo",
+      "model": "Lenovo T22i-30 21.5\" Monitor 1920x1080 60Hz 6ms IPS",
+      "source_page": "https://rebuya.com/monitors/lenovo-t22i-30-215-monitor-1920x1080-60hz-6ms-ips-23c8ecaa/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:27:00Z",
+          "price_usd": 149.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "LG",
+      "model": "LG 27GR83Q-B 27\" UltraGear QHD 1ms 240Hz Gaming Monitor",
+      "source_page": "https://rebuya.com/monitors/lg-27gr83q-b-27-ultragear-qhd-1ms-240hz-gaming-monitor-03ab370e/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:59:00Z",
+          "price_usd": 269.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Mobile Pixels",
+      "model": "Mobile Pixels 16\" Glance FHD 1080P Portable Monitor",
+      "source_page": "https://rebuya.com/monitors/mobile-pixels-16-glance-fhd-1080p-portable-monitor-certified-f935a34e/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:45:00Z",
+          "price_usd": 109.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Panasonic",
+      "model": "Panasonic TH-75BQ1W 75-inch 4K Ultra HD Commercial Display",
+      "source_page": "https://rebuya.com/monitors/panasonic-th-75bq1w-75-inch-4k-ultra-hd-commercial-display-109ff6fe/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T20:58:00Z",
+          "price_usd": 2297.49,
+          "condition": "openbox",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Samsung",
+      "model": "Samsung 27\" 1080p Smart Monitor Streaming TV",
+      "source_page": "https://rebuya.com/monitors/samsung-27-1080p-smart-monitor-streaming-tv-certified-34e4901b/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:45:00Z",
+          "price_usd": 178.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "ViewSonic",
+      "model": "ViewSonic 15.6 inch 1080p Portable IPS Monitor",
+      "source_page": "https://rebuya.com/monitors/viewsonic-156-inch-1080p-portable-ips-monitor-with-mobile-ergonomics-usb-c-and-mini-hdmi-for-home-and-office-certif-a638b855/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:45:00Z",
+          "price_usd": 59.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Acer",
+      "model": "Acer Vero B277U Gbmiiprzx UM.HB7AA.G03 27 inch LCD Monitor",
+      "source_page": "https://rebuya.com/monitors/acer-vero-b277u-gbmiiprzx-umhb7aag03-27-inches-lcd-monitor-f4b1e4aa/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T20:58:00Z",
+          "price_usd": 158.49,
+          "condition": "openbox",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Apple",
+      "model": "Apple Studio Display",
+      "source_page": "https://rebuya.com/monitors/refurbished-apple-studio-display-standard-glass-tilt-and-height-adjustable-stand-c6f69efa/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T14:37:00Z",
+          "price_usd": 1659.0,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "ASUS",
+      "model": "Asus C624B 24-inch Business Monitor 1920 x 1200",
+      "source_page": "https://rebuya.com/monitors/asus-c624b-24-inch-business-monitor-1920-x-1200-1610-built-in-speakers-46b5542e/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T20:58:00Z",
+          "price_usd": 99.0,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Dell",
+      "model": "Dell 23.8\" FHD USB-C Hub LED Monitor",
+      "source_page": "https://rebuya.com/monitors/dell-238-fhd-usb-c-hub-led-monitor-169-5ms-15001-contrast-dell-p2425he-adfa51e3/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T16:48:00Z",
+          "price_usd": 186.78,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "HP",
+      "model": "HP E22 G5 FHD Monitor | 22”",
+      "source_page": "https://rebuya.com/monitors/hp-e22-g5-fhd-monitor-22-1920-x-1080-d5283616/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T16:13:00Z",
+          "price_usd": 174.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "LG",
+      "model": "LG 32UN650-W 32\" UHD 3840x2160 IPS Ultrafine Monitor",
+      "source_page": "https://rebuya.com/monitors/lg-32un650-w-32-uhd-3840x2160-ips-ultrafine-monitor-with-hdr-10-981b39de/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:59:00Z",
+          "price_usd": 349.97,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Mobile Pixels",
+      "model": "Mobile Pixels Trio Max Portable Monitor",
+      "source_page": "https://rebuya.com/monitors/mobile-pixels-trio-max-portable-monitor-141-triple-monitor-certified-b06dba13/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:45:00Z",
+          "price_usd": 219.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Panasonic",
+      "model": "Panasonic TH-75EQ1W 4K Digital Display",
+      "source_page": "https://rebuya.com/monitors/panasonic-th-75eq1w-4k-digital-display-75282306/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T20:58:00Z",
+          "price_usd": 1234.97,
+          "condition": "openbox",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Samsung",
+      "model": "Samsung 34 inch Odyssey G55T WQHD HDR Curved Gaming Monitor",
+      "source_page": "https://rebuya.com/monitors/samsung-34-inch-odyssey-g55t-wqhd-hdr-curved-gaming-monitor-1872af0c/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:59:00Z",
+          "price_usd": 379.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "ViewSonic",
+      "model": "ViewSonic 15.6\" 1080p FHD Portable LED IPS Monitor",
+      "source_page": "https://rebuya.com/monitors/viewsonic-156-1080p-fhd-portable-led-ips-monitor-certified-3af9c243/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:45:00Z",
+          "price_usd": 109.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Apple",
+      "model": "Apple Studio Display",
+      "source_page": "https://rebuya.com/monitors/refurbished-studio-display-nano-texture-glass-tilt-adjustable-stand-b096fad9/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T14:37:00Z",
+          "price_usd": 1609.0,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "ASUS",
+      "model": "Asus VG247Q1A 90LM0751-B011B0 24 inch LED Monitor",
+      "source_page": "https://rebuya.com/monitors/asus-vg247q1a-90lm0751-b011b0-24-inches-led-monitor-96fc5ef2/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T20:58:00Z",
+          "price_usd": 135.49,
+          "condition": "openbox",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Dell",
+      "model": "Dell 23.8\" FHD Video Conferencing Monitor",
+      "source_page": "https://rebuya.com/monitors/dell-238-fhd-video-conferencing-monitor-169-5ms-10001-contrast-dell-p2424heb-fbe47aec/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T16:48:00Z",
+          "price_usd": 372.8,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "HP",
+      "model": "HP E24t G5 23.8\" Multi-Touch Monitor",
+      "source_page": "https://rebuya.com/monitors/hp-e24t-g5-238-multi-touch-monitor-b428edbf/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T16:29:00Z",
+          "price_usd": 224.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "LG",
+      "model": "LG 34\" Curved UltraWide WQHD HDR 10 100Hz Monitor",
+      "source_page": "https://rebuya.com/monitors/lg-34-curved-ultrawide-wqhd-hdr-10-100hz-monitor-with-usb-type-c-4387df54/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:59:00Z",
+          "price_usd": 329.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Samsung",
+      "model": "Samsung 34\" Odyssey OLED G8 Ultra-WQHD Curved Gaming Monitor",
+      "source_page": "https://rebuya.com/monitors/samsung-34-odyssey-oled-g8-ultra-wqhd-curved-gaming-monitor-553472b9/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:59:00Z",
+          "price_usd": 1139.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "ViewSonic",
+      "model": "ViewSonic 15.6\" 1080p IPS Portable Monitor",
+      "source_page": "https://rebuya.com/monitors/viewsonic-156-1080p-ips-portable-monitor-with-2-way-powered-40w-usb-c-75-hz-black-certified-063fa513/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:45:00Z",
+          "price_usd": 219.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Apple",
+      "model": "Apple Studio Display",
+      "source_page": "https://rebuya.com/monitors/refurbished-studio-display-nano-texture-glass-tilt-and-height-adjustable-stand-d8a205d0/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T14:37:00Z",
+          "price_usd": 1949.0,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Dell",
+      "model": "Dell 24 Monitor - SE2426H",
+      "source_page": "https://rebuya.com/monitors/dell-24-monitor-se2426h-238-inch-ec963a9f/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T16:29:00Z",
+          "price_usd": 95.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "HP",
+      "model": "HP E24t G5 FHD Touch Monitor",
+      "source_page": "https://rebuya.com/monitors/hp-e24t-g5-fhd-touch-monitor-24-1920-x-1080-2190f281/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T16:13:00Z",
+          "price_usd": 257.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "LG",
+      "model": "LG 34BP65C-B 34” 21:9 QHD UltraWide Curved Monitor",
+      "source_page": "https://rebuya.com/monitors/lg-34bp65c-b-34-219-qhd-ultrawide-curved-monitor-9939cffd/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T16:29:00Z",
+          "price_usd": 367.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Samsung",
+      "model": "Samsung 65\" Samsung Flip 2.0 Interactive UHD Monitor",
+      "source_page": "https://rebuya.com/monitors/samsung-65-samsung-flip-20-interactive-uhd-monitor-certified-02f625a0/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:45:00Z",
+          "price_usd": 999.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "ViewSonic",
+      "model": "ViewSonic 15.6\" 16:9 Portable IPS Monitor",
+      "source_page": "https://rebuya.com/monitors/viewsonic-156-169-portable-ips-monitor-certified-77884fca/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:45:00Z",
+          "price_usd": 139.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Apple",
+      "model": "Apple Studio Display - Standard glass",
+      "source_page": "https://rebuya.com/monitors/apple-studio-display-standard-glass-vesa-mount-adapter-stand-not-included-mfey4lla-2026-16ad16e9/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T17:08:00Z",
+          "price_usd": 1424.0,
+          "condition": "openbox",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Dell",
+      "model": "Dell 24\" Rotating Used Monitor DisplayPort P2414h Computer",
+      "source_page": "https://rebuya.com/monitors/dell-24-rotating-used-monitor-displayport-p2414h-computer-display-6e585553/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T20:58:00Z",
+          "price_usd": 150.0,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "HP",
+      "model": "HP E27 G5 27\" Class Full HD LCD Monitor",
+      "source_page": "https://rebuya.com/monitors/hp-e27-g5-27-class-full-hd-lcd-monitor-169-black-silver-09848343/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T16:29:00Z",
+          "price_usd": 147.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "LG",
+      "model": "LG 45GR75DCB 45-inch Ultragear Curved Monitor",
+      "source_page": "https://rebuya.com/monitors/lg-45gr75dcb-45-inch-ultragear-curved-monitor-3-way-adjustable-stand-5652c55c/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:59:00Z",
+          "price_usd": 749.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Samsung",
+      "model": "Samsung LH55QBCNBGCXGO 55 inch 16/7 LCD Large Format Monitor",
+      "source_page": "https://rebuya.com/monitors/samsung-lh55qbcnbgcxgo-55-inches-167-lcd-large-format-monitor-2fba9d8b/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T20:58:00Z",
+          "price_usd": 985.97,
+          "condition": "openbox",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "ViewSonic",
+      "model": "ViewSonic 15.6\" 4K UHD Portable LED IPS Monitor",
+      "source_page": "https://rebuya.com/monitors/viewsonic-156-4k-uhd-portable-led-ips-monitor-certified-e1d72001/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:45:00Z",
+          "price_usd": 329.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Apple",
+      "model": "Apple Studio Display 27-inch Retina 5K",
+      "source_page": "https://rebuya.com/monitors/apple-studio-display-27-inch-retina-5k-with-thunderbolt-5-90ac05e9/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:14:00Z",
+          "price_usd": 1399.0,
+          "condition": "openbox",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Dell",
+      "model": "Dell 27 Monitor - SE2726H",
+      "source_page": "https://rebuya.com/monitors/dell-27-monitor-se2726h-27-inch-6121e3b4/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T16:29:00Z",
+          "price_usd": 115.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "HP",
+      "model": "HP E27 G5 FHD Monitor | 27”",
+      "source_page": "https://rebuya.com/monitors/hp-e27-g5-fhd-monitor-27-1920-x-1080-d8e3416e/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T16:13:00Z",
+          "price_usd": 151.53,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "LG",
+      "model": "LG 49XS4P-B 49 inch FHD Window Facing Display",
+      "source_page": "https://rebuya.com/monitors/lg-49xs4p-b-49-inches-fhd-window-facing-display-fdf9cd01/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T20:58:00Z",
+          "price_usd": 1815.49,
+          "condition": "openbox",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Samsung",
+      "model": "Samsung S3 Essential 27\" FHD IPS 120Hz 5ms Slim Monitor",
+      "source_page": "https://rebuya.com/monitors/samsung-s3-essential-27-fhd-ips-120hz-5ms-slim-monitor-black-ls27f32dganxza-d9021448/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:05:00Z",
+          "price_usd": 83.99,
+          "condition": "openbox",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "ViewSonic",
+      "model": "ViewSonic 16 inch 1080p FHD IPS Portable Monitor",
+      "source_page": "https://rebuya.com/monitors/viewsonic-16-inch-1080p-fhd-ips-portable-monitor-with-eye-care-built-in-stand-usb-c-mini-hdmi-certified-cfa65a24/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:45:00Z",
+          "price_usd": 69.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Apple",
+      "model": "Apple Studio Display XDR",
+      "source_page": "https://rebuya.com/monitors/refurbished-studio-display-xdr-nano-texture-glass-tilt-and-height-adjustable-stand-969ce43a/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T14:37:00Z",
+          "price_usd": 3059.0,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Dell",
+      "model": "Dell 27 Monitor P2725H",
+      "source_page": "https://rebuya.com/monitors/dell-27-monitor-p2725h-d37dc8f5/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T16:15:00Z",
+          "price_usd": 290.49,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "HP",
+      "model": "HP EliteDisplay E243 24\" Full HD LED Monitor",
+      "source_page": "https://rebuya.com/monitors/refurbished-hp-elitedisplay-e243-24-full-hd-led-monitor-hdmi-displayport-e5306911/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T20:58:00Z",
+          "price_usd": 120.0,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "LG",
+      "model": "LG 55TC3CG-H 55 inch Digital Signage UHD Monitor",
+      "source_page": "https://rebuya.com/monitors/lg-55tc3cg-h-55-inches-digital-signage-uhd-monitor-19a49762/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T20:58:00Z",
+          "price_usd": 1791.97,
+          "condition": "openbox",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "ViewSonic",
+      "model": "ViewSonic 16\" 1080p IPS Portable Gaming Monitor",
+      "source_page": "https://rebuya.com/monitors/viewsonic-16-1080p-ips-portable-gaming-monitor-144hz-usb-c-mini-hdmi-black-certified-41d7fb63/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:45:00Z",
+          "price_usd": 109.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Dell",
+      "model": "Dell 27 Plus QHD Monitor - S2725DSM",
+      "source_page": "https://rebuya.com/monitors/dell-27-plus-qhd-monitor-s2725dsm-a609b609/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T16:29:00Z",
+          "price_usd": 184.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "HP",
+      "model": "HP OMEN 27 qz QHD 165Hz Gaming Monitor",
+      "source_page": "https://rebuya.com/monitors/hp-omen-27-qz-qhd-165hz-gaming-monitor-27-2560-x-1440-a994b630/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T16:13:00Z",
+          "price_usd": 179.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "LG",
+      "model": "LG 55VL5F-A 55 inch Digital Signage FHD Monitor",
+      "source_page": "https://rebuya.com/monitors/lg-55vl5f-a-55-inches-digital-signage-fhd-monitor-dc118e0a/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T20:58:00Z",
+          "price_usd": 1119.97,
+          "condition": "openbox",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "ViewSonic",
+      "model": "ViewSonic 16\" 1080p Portable IPS Monitor",
+      "source_page": "https://rebuya.com/monitors/viewsonic-16-1080p-portable-ips-monitor-with-mobile-ergonomics-usb-c-and-mini-hdmi-for-home-and-office-certified-4eb5f01d/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:45:00Z",
+          "price_usd": 79.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Dell",
+      "model": "Dell 27 Plus QHD USB-C Monitor",
+      "source_page": "https://rebuya.com/monitors/dell-27-plus-qhd-usb-c-monitor-s2725dc-ae930680/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T16:29:00Z",
+          "price_usd": 223.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "HP",
+      "model": "HP P22h G5 21.5\" FHD Monitor",
+      "source_page": "https://rebuya.com/monitors/hp-p22h-g5-215-fhd-monitor-169-5ms-10001-contrast-64w30aaaba-b029701b/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T16:48:00Z",
+          "price_usd": 93.73,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "LG",
+      "model": "LG 86UL3J-B 86 inch 4K UHD LCD Digital Signage Monitor",
+      "source_page": "https://rebuya.com/monitors/lg-86ul3j-b-86-inches-4k-uhd-lcd-digital-signage-monitor-64ac2269/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T20:58:00Z",
+          "price_usd": 935.49,
+          "condition": "openbox",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "ViewSonic",
+      "model": "ViewSonic 16\" 1200p IPS Wireless Portable Monitor",
+      "source_page": "https://rebuya.com/monitors/viewsonic-16-1200p-ips-wireless-portable-monitor-with-2-way-powered-60w-usb-c-60-hz-black-certified-5c2690dc/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:45:00Z",
+          "price_usd": 209.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Dell",
+      "model": "Dell 34\" WQHD Curved Video Conferencing Monitor",
+      "source_page": "https://rebuya.com/monitors/dell-34-wqhd-curved-video-conferencing-monitor-2109-5ms-10001-contrast-dell-p3424web-19f66f1a/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T16:48:00Z",
+          "price_usd": 613.8,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "HP",
+      "model": "HP P24h G4 FHD Monitor | 24”",
+      "source_page": "https://rebuya.com/monitors/hp-p24h-g4-fhd-monitor-24-1920-x-1080-ea111ab6/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T16:13:00Z",
+          "price_usd": 127.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "LG",
+      "model": "LG Outdoor Series 55 inch LCD display",
+      "source_page": "https://rebuya.com/monitors/lg-outdoor-series-55-inches-lcd-display-2ea39e97/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T20:58:00Z",
+          "price_usd": 4101.49,
+          "condition": "openbox",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "ViewSonic",
+      "model": "ViewSonic 16\" WQXGA 1600p IPS Portable Monitor",
+      "source_page": "https://rebuya.com/monitors/viewsonic-16-wqxga-1600p-ips-portable-monitor-with-2-way-powered-65w-usb-c-60-hz-black-certified-98eceb1f/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:45:00Z",
+          "price_usd": 239.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Dell",
+      "model": "Dell C1WK8 14-inch LCD Screen Display",
+      "source_page": "https://rebuya.com/monitors/dell-c1wk8-14-inch-lcd-screen-display-00caecba/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T20:58:00Z",
+          "price_usd": 79.49,
+          "condition": "openbox",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "HP",
+      "model": "HP S3 Pro 322pf FHD Monitor",
+      "source_page": "https://rebuya.com/monitors/hp-s3-pro-322pf-fhd-monitor-22-1920-x-1080-246950f7/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T16:13:00Z",
+          "price_usd": 92.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "LG",
+      "model": "LG UH5F-H 75UH5F-H 75\" Digital Signage Display",
+      "source_page": "https://rebuya.com/monitors/lg-uh5f-h-75uh5f-h-75-digital-signage-display-9b9292fd/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T20:41:00Z",
+          "price_usd": 1405.97,
+          "condition": "openbox",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "ViewSonic",
+      "model": "ViewSonic 16\" WQXGA 1600p IPS Touchscreen Portable Monitor",
+      "source_page": "https://rebuya.com/monitors/viewsonic-16-wqxga-1600p-ips-touchscreen-portable-monitor-60-hz-black-certified-6c2bf2f6/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:45:00Z",
+          "price_usd": 199.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Dell",
+      "model": "Dell C5XHT 15 inch LCD Screen Display",
+      "source_page": "https://rebuya.com/monitors/dell-c5xht-15-inches-lcd-screen-display-337d5aab/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T20:58:00Z",
+          "price_usd": 66.49,
+          "condition": "openbox",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "HP",
+      "model": "HP S3 Pro 324pe FHD Monitor",
+      "source_page": "https://rebuya.com/monitors/hp-s3-pro-324pe-fhd-monitor-24-1920-x-1080-b80984e7/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T16:13:00Z",
+          "price_usd": 164.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "LG",
+      "model": "LG UH5F-H 75UH5F-H 75\"\" Digital Signage Display",
+      "source_page": "https://rebuya.com/monitors/lg-uh5f-h-75uh5f-h-75-digital-signage-display-43edd000/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T20:58:00Z",
+          "price_usd": 1405.97,
+          "condition": "openbox",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "ViewSonic",
+      "model": "ViewSonic 17\" 16:9 FreeSync 144 Hz IPS Monitor",
+      "source_page": "https://rebuya.com/monitors/viewsonic-17-169-freesync-144-hz-ips-monitor-certified-06417682/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:45:00Z",
+          "price_usd": 179.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Dell",
+      "model": "Dell E2020H 19.5\" HD+ LED LCD Monitor",
+      "source_page": "https://rebuya.com/monitors/dell-e2020h-195-hd-led-lcd-monitor-5ms-169-10001-contrast-dell-e2020h-325fb946/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T16:48:00Z",
+          "price_usd": 93.73,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "HP",
+      "model": "HP S3 Pro 324pf FHD Monitor",
+      "source_page": "https://rebuya.com/monitors/hp-s3-pro-324pf-fhd-monitor-24-1920-x-1080-1dfdc10b/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T16:13:00Z",
+          "price_usd": 102.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "LG",
+      "model": "LG UltraGear 27\" QHD Glossy OLED Gaming Monitor 0.03ms 240Hz",
+      "source_page": "https://rebuya.com/monitors/lg-ultragear-27-qhd-glossy-oled-gaming-monitor-003ms-240hz-black-27gx704a-b-1a482717/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:05:00Z",
+          "price_usd": 379.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "ViewSonic",
+      "model": "ViewSonic 22\" 16:9 SuperClear LCD Monitor",
+      "source_page": "https://rebuya.com/monitors/viewsonic-22-169-superclear-lcd-monitor-certified-85b93ec1/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:45:00Z",
+          "price_usd": 79.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Dell",
+      "model": "Dell E2026H (Dell VHDWG) Pro 20 inch LED Monitor",
+      "source_page": "https://rebuya.com/monitors/dell-e2026h-dell-vhdwg-pro-20-inches-led-monitor-6486eb7b/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T20:58:00Z",
+          "price_usd": 104.97,
+          "condition": "openbox",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "HP",
+      "model": "HP S3 Pro 324ph FHD Monitor",
+      "source_page": "https://rebuya.com/monitors/hp-s3-pro-324ph-fhd-monitor-24-1920-x-1080-e360b119/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T16:13:00Z",
+          "price_usd": 143.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "LG",
+      "model": "LG UltraWide 34\" WQHD Cured Monitor 5ms 144Hz HDR10",
+      "source_page": "https://rebuya.com/monitors/lg-ultrawide-34-wqhd-cured-monitor-5ms-144hz-hdr10-black-34u620b-b-2026-model-849b75e7/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:05:00Z",
+          "price_usd": 239.99,
+          "condition": "openbox",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "ViewSonic",
+      "model": "ViewSonic 22\" Single Point Resistive Touch Screen Monitor",
+      "source_page": "https://rebuya.com/monitors/viewsonic-22-single-point-resistive-touch-screen-monitor-c-grade-6f5bab8f/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T15:45:00Z",
+          "price_usd": 149.99,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
+        }
+      ]
+    },
+    {
+      "brand": "Dell",
+      "model": "Dell E2222H 21.45\" FHD LED Monitor",
+      "source_page": "https://rebuya.com/monitors/dell-e2222h-2145-fhd-led-monitor-169-5ms-30001-contrast-dell-e2222h-58b68fb9/",
+      "observations": [
+        {
+          "model_checked_at": "2026-11-29T16:48:00Z",
+          "price_usd": 93.73,
+          "condition": "refurb",
+          "snapshot_sha256": "e39e2cbbc7c372a5aef3fd26e834efb91e2da1edda78bd5d43d2744296bc8ae9"
         }
       ]
     }
