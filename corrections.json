@@ -1,1 +1,1058 @@
-[]
+[
+  {
+    "recordedAt": "2026-12-01T21:39:06.213Z",
+    "sourceCommit": "e7a0456d76fd9e21569d504abacc9aa271c1310e",
+    "changes": [
+      {
+        "productId": "cpu-1969",
+        "source": "cpu.live",
+        "sourceProductId": 1969,
+        "date": "2026-11-28",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-28",
+          "price": 164.99,
+          "store": "Amazon",
+          "retailers": 3,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-28",
+          "price": 164.99,
+          "store": "Amazon",
+          "retailers": 4,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "cpu-7901",
+        "source": "cpu.live",
+        "sourceProductId": 7901,
+        "date": "2026-11-28",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-28",
+          "price": 129.99,
+          "store": "Amazon",
+          "retailers": 3,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-28",
+          "price": 129.99,
+          "store": "Amazon",
+          "retailers": 4,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "cpu-4400",
+        "source": "cpu.live",
+        "sourceProductId": 4400,
+        "date": "2026-11-28",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-28",
+          "price": 539.99,
+          "store": "Amazon",
+          "retailers": 1,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-28",
+          "price": 539.99,
+          "store": "Amazon",
+          "retailers": 2,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "cpu-10491",
+        "source": "cpu.live",
+        "sourceProductId": 10491,
+        "date": "2026-11-28",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-28",
+          "price": 1330,
+          "store": "Saitech",
+          "retailers": 1,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-28",
+          "price": 1330,
+          "store": "Saitech",
+          "retailers": 2,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "cpu-1682",
+        "source": "cpu.live",
+        "sourceProductId": 1682,
+        "date": "2026-11-28",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-28",
+          "price": 169.99,
+          "store": "Amazon",
+          "retailers": 3,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-28",
+          "price": 169.99,
+          "store": "Amazon",
+          "retailers": 4,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "cpu-1980",
+        "source": "cpu.live",
+        "sourceProductId": 1980,
+        "date": "2026-11-28",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-28",
+          "price": 149.99,
+          "store": "B&H Photo",
+          "retailers": 3,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-28",
+          "price": 149.99,
+          "store": "B&H Photo",
+          "retailers": 4,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "cpu-1998",
+        "source": "cpu.live",
+        "sourceProductId": 1998,
+        "date": "2026-11-28",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-28",
+          "price": 119.99,
+          "store": "Amazon",
+          "retailers": 3,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-28",
+          "price": 119.99,
+          "store": "Amazon",
+          "retailers": 4,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "cpu-7915",
+        "source": "cpu.live",
+        "sourceProductId": 7915,
+        "date": "2026-11-28",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-28",
+          "price": 469.99,
+          "store": "Central Computers (in store)",
+          "retailers": 1,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-28",
+          "price": 469.99,
+          "store": "Central Computers (in store)",
+          "retailers": 2,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "cpu-2008",
+        "source": "cpu.live",
+        "sourceProductId": 2008,
+        "date": "2026-11-28",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-28",
+          "price": 99.99,
+          "store": "Central Computers (in store)",
+          "retailers": 2,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-28",
+          "price": 99.99,
+          "store": "Central Computers (in store)",
+          "retailers": 3,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "cpu-5630",
+        "source": "cpu.live",
+        "sourceProductId": 5630,
+        "date": "2026-11-28",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-28",
+          "price": 4499.99,
+          "store": "Micro Center (in store)",
+          "retailers": 2,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-28",
+          "price": 4499.99,
+          "store": "Micro Center (in store)",
+          "retailers": 3,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "cpu-1960",
+        "source": "cpu.live",
+        "sourceProductId": 1960,
+        "date": "2026-11-28",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-28",
+          "price": 429.99,
+          "store": "Micro Center (in store)",
+          "retailers": 1,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-28",
+          "price": 429.99,
+          "store": "Micro Center (in store)",
+          "retailers": 2,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "cpu-10492",
+        "source": "cpu.live",
+        "sourceProductId": 10492,
+        "date": "2026-11-28",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-28",
+          "price": 2585,
+          "store": "Saitech",
+          "retailers": 1,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-28",
+          "price": 2585,
+          "store": "Saitech",
+          "retailers": 2,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "cpu-3053",
+        "source": "cpu.live",
+        "sourceProductId": 3053,
+        "date": "2026-11-28",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-28",
+          "price": 169.99,
+          "store": "Micro Center (in store)",
+          "retailers": 3,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-28",
+          "price": 169.99,
+          "store": "Micro Center (in store)",
+          "retailers": 4,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "cpu-1891",
+        "source": "cpu.live",
+        "sourceProductId": 1891,
+        "date": "2026-11-28",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-28",
+          "price": 244.99,
+          "store": "Amazon",
+          "retailers": 3,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-28",
+          "price": 244.99,
+          "store": "Amazon",
+          "retailers": 4,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "cpu-5627",
+        "source": "cpu.live",
+        "sourceProductId": 5627,
+        "date": "2026-11-28",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-28",
+          "price": 6499.99,
+          "store": "Central Computers (in store)",
+          "retailers": 2,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-28",
+          "price": 5099,
+          "store": "Newegg",
+          "retailers": 3,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "cpu-5634",
+        "source": "cpu.live",
+        "sourceProductId": 5634,
+        "date": "2026-11-28",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-28",
+          "price": 2999.99,
+          "store": "Central Computers (in store)",
+          "retailers": 2,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-28",
+          "price": 2999.99,
+          "store": "Central Computers (in store)",
+          "retailers": 3,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "cpu-2030",
+        "source": "cpu.live",
+        "sourceProductId": 2030,
+        "date": "2026-11-28",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-28",
+          "price": 336.5,
+          "store": "B&H Photo",
+          "retailers": 1,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-28",
+          "price": 336.5,
+          "store": "Newegg",
+          "retailers": 2,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "cpu-3814",
+        "source": "cpu.live",
+        "sourceProductId": 3814,
+        "date": "2026-11-28",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-28",
+          "price": 2872,
+          "store": "Saitech",
+          "retailers": 1,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-28",
+          "price": 2872,
+          "store": "Saitech",
+          "retailers": 2,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "cpu-5629",
+        "source": "cpu.live",
+        "sourceProductId": 5629,
+        "date": "2026-11-28",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-28",
+          "price": 5499.99,
+          "store": "Central Computers (in store)",
+          "retailers": 1,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-28",
+          "price": 5499.99,
+          "store": "Central Computers (in store)",
+          "retailers": 2,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "cpu-5631",
+        "source": "cpu.live",
+        "sourceProductId": 5631,
+        "date": "2026-11-28",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-28",
+          "price": 6999.99,
+          "store": "Central Computers (in store)",
+          "retailers": 1,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-28",
+          "price": 6999.99,
+          "store": "Central Computers (in store)",
+          "retailers": 2,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "cpu-5639",
+        "source": "cpu.live",
+        "sourceProductId": 5639,
+        "date": "2026-11-28",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-28",
+          "price": 1999.99,
+          "store": "Central Computers (in store)",
+          "retailers": 1,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-28",
+          "price": 1999.99,
+          "store": "Central Computers (in store)",
+          "retailers": 2,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "cpu-5674",
+        "source": "cpu.live",
+        "sourceProductId": 5674,
+        "date": "2026-11-28",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-28",
+          "price": 2799.99,
+          "store": "Micro Center (in store)",
+          "retailers": 1,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-28",
+          "price": 2799.99,
+          "store": "Micro Center (in store)",
+          "retailers": 2,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "cpu-5688",
+        "source": "cpu.live",
+        "sourceProductId": 5688,
+        "date": "2026-11-28",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-28",
+          "price": 5656.99,
+          "store": "CDW",
+          "retailers": 1,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-28",
+          "price": 5399.99,
+          "store": "Newegg",
+          "retailers": 2,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "cpu-5715",
+        "source": "cpu.live",
+        "sourceProductId": 5715,
+        "date": "2026-11-28",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-28",
+          "price": 5167,
+          "store": "Saitech",
+          "retailers": 1,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-28",
+          "price": 5167,
+          "store": "Saitech",
+          "retailers": 2,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "cpu-10497",
+        "source": "cpu.live",
+        "sourceProductId": 10497,
+        "date": "2026-11-28",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-28",
+          "price": 2960,
+          "store": "Saitech",
+          "retailers": 1,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-28",
+          "price": 2960,
+          "store": "Saitech",
+          "retailers": 2,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "cpu-10524",
+        "source": "cpu.live",
+        "sourceProductId": 10524,
+        "date": "2026-11-28",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-28",
+          "price": 3721,
+          "store": "Saitech",
+          "retailers": 1,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-28",
+          "price": 3721,
+          "store": "Saitech",
+          "retailers": 2,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "cpu-10542",
+        "source": "cpu.live",
+        "sourceProductId": 10542,
+        "date": "2026-11-28",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-28",
+          "price": 1519.99,
+          "store": "CDW",
+          "retailers": 1,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-28",
+          "price": 1519.99,
+          "store": "CDW",
+          "retailers": 2,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "ssd-5387",
+        "source": "ssd.live",
+        "sourceProductId": 5387,
+        "date": "2026-11-29",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-29",
+          "price": 384.99,
+          "store": "B&H Photo",
+          "retailers": 6,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-29",
+          "price": 384.99,
+          "store": "B&H Photo",
+          "retailers": 7,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "ssd-7293",
+        "source": "ssd.live",
+        "sourceProductId": 7293,
+        "date": "2026-11-29",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-29",
+          "price": 1199.99,
+          "store": "Micro Center (in store)",
+          "retailers": 6,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-29",
+          "price": 1199.99,
+          "store": "Micro Center (in store)",
+          "retailers": 7,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "ssd-7333",
+        "source": "ssd.live",
+        "sourceProductId": 7333,
+        "date": "2026-11-29",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-29",
+          "price": 209.99,
+          "store": "Samsung Store",
+          "retailers": 1,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-29",
+          "price": 209.99,
+          "store": "Samsung Store",
+          "retailers": 2,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "ssd-1950",
+        "source": "ssd.live",
+        "sourceProductId": 1950,
+        "date": "2026-11-29",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-29",
+          "price": 279.99,
+          "store": "Micro Center (in store)",
+          "retailers": 1,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-29",
+          "price": 279.99,
+          "store": "Micro Center (in store)",
+          "retailers": 2,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "ssd-2649",
+        "source": "ssd.live",
+        "sourceProductId": 2649,
+        "date": "2026-11-29",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-29",
+          "price": 248,
+          "store": "B&H Photo",
+          "retailers": 4,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-29",
+          "price": 248,
+          "store": "B&H Photo",
+          "retailers": 5,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "ssd-4158",
+        "source": "ssd.live",
+        "sourceProductId": 4158,
+        "date": "2026-11-29",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-29",
+          "price": 699.99,
+          "store": "Micro Center (in store)",
+          "retailers": 5,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-29",
+          "price": 699.99,
+          "store": "Micro Center (in store)",
+          "retailers": 6,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "ssd-4444",
+        "source": "ssd.live",
+        "sourceProductId": 4444,
+        "date": "2026-11-29",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-29",
+          "price": 316.22,
+          "store": "B&H Photo",
+          "retailers": 6,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-29",
+          "price": 316.22,
+          "store": "B&H Photo",
+          "retailers": 7,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "ssd-4448",
+        "source": "ssd.live",
+        "sourceProductId": 4448,
+        "date": "2026-11-29",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-29",
+          "price": 899.99,
+          "store": "Micro Center (in store)",
+          "retailers": 5,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-29",
+          "price": 899.99,
+          "store": "Micro Center (in store)",
+          "retailers": 6,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "ssd-4462",
+        "source": "ssd.live",
+        "sourceProductId": 4462,
+        "date": "2026-11-29",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-29",
+          "price": 224.99,
+          "store": "B&H Photo",
+          "retailers": 6,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-29",
+          "price": 224.99,
+          "store": "B&H Photo",
+          "retailers": 7,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "ssd-5360",
+        "source": "ssd.live",
+        "sourceProductId": 5360,
+        "date": "2026-11-29",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-29",
+          "price": 314.99,
+          "store": "B&H Photo",
+          "retailers": 4,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-29",
+          "price": 314.99,
+          "store": "B&H Photo",
+          "retailers": 5,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "ssd-5867",
+        "source": "ssd.live",
+        "sourceProductId": 5867,
+        "date": "2026-11-29",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-29",
+          "price": 299.99,
+          "store": "B&H Photo",
+          "retailers": 4,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-29",
+          "price": 299.99,
+          "store": "B&H Photo",
+          "retailers": 5,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "ssd-2382",
+        "source": "ssd.live",
+        "sourceProductId": 2382,
+        "date": "2026-11-29",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-29",
+          "price": 159.99,
+          "store": "Amazon",
+          "retailers": 3,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-29",
+          "price": 159.99,
+          "store": "Amazon",
+          "retailers": 4,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "ssd-3276",
+        "source": "ssd.live",
+        "sourceProductId": 3276,
+        "date": "2026-11-29",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-29",
+          "price": 2749.99,
+          "store": "B&H Photo",
+          "retailers": 3,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-29",
+          "price": 2749.99,
+          "store": "B&H Photo",
+          "retailers": 4,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "ssd-6917",
+        "source": "ssd.live",
+        "sourceProductId": 6917,
+        "date": "2026-11-29",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-29",
+          "price": 449.99,
+          "store": "Micro Center (in store)",
+          "retailers": 2,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-29",
+          "price": 449.99,
+          "store": "Micro Center (in store)",
+          "retailers": 3,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "ssd-9397",
+        "source": "ssd.live",
+        "sourceProductId": 9397,
+        "date": "2026-11-29",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-29",
+          "price": 1449.99,
+          "store": "Amazon",
+          "retailers": 2,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-29",
+          "price": 1449.99,
+          "store": "Amazon",
+          "retailers": 3,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "ssd-3296",
+        "source": "ssd.live",
+        "sourceProductId": 3296,
+        "date": "2026-11-29",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-29",
+          "price": 219.99,
+          "store": "Micro Center (in store)",
+          "retailers": 4,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-29",
+          "price": 219.99,
+          "store": "Micro Center (in store)",
+          "retailers": 5,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "ssd-5394",
+        "source": "ssd.live",
+        "sourceProductId": 5394,
+        "date": "2026-11-29",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-29",
+          "price": 1399.99,
+          "store": "Micro Center (in store)",
+          "retailers": 5,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-29",
+          "price": 1399.99,
+          "store": "Micro Center (in store)",
+          "retailers": 6,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "ssd-6991",
+        "source": "ssd.live",
+        "sourceProductId": 6991,
+        "date": "2026-11-29",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-29",
+          "price": 169.99,
+          "store": "SanDisk Store",
+          "retailers": 4,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-29",
+          "price": 169.99,
+          "store": "SanDisk Store",
+          "retailers": 5,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "ssd-6993",
+        "source": "ssd.live",
+        "sourceProductId": 6993,
+        "date": "2026-11-29",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-29",
+          "price": 99.99,
+          "store": "SanDisk Store",
+          "retailers": 4,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-29",
+          "price": 99.99,
+          "store": "SanDisk Store",
+          "retailers": 5,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "hdd-3582",
+        "source": "hdd.live",
+        "sourceProductId": 3582,
+        "date": "2026-11-27",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-27",
+          "price": 1300,
+          "store": "Amazon",
+          "retailers": 4,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-27",
+          "price": 1300,
+          "store": "Amazon",
+          "retailers": 5,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "hdd-4693",
+        "source": "hdd.live",
+        "sourceProductId": 4693,
+        "date": "2026-11-27",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-27",
+          "price": 782.99,
+          "store": "Amazon",
+          "retailers": 4,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-27",
+          "price": 782.99,
+          "store": "Newegg",
+          "retailers": 5,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "hdd-6690",
+        "source": "hdd.live",
+        "sourceProductId": 6690,
+        "date": "2026-11-27",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-27",
+          "price": 614.77,
+          "store": "Amazon",
+          "retailers": 2,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-27",
+          "price": 614.77,
+          "store": "Amazon",
+          "retailers": 3,
+          "sourceWeek": "2026-W48"
+        }
+      },
+      {
+        "productId": "hdd-6700",
+        "source": "hdd.live",
+        "sourceProductId": 6700,
+        "date": "2026-11-27",
+        "week": "2026-W48",
+        "before": {
+          "date": "2026-11-27",
+          "price": 499.99,
+          "store": "Central Computers (in store)",
+          "retailers": 4,
+          "sourceWeek": "2026-W48"
+        },
+        "after": {
+          "date": "2026-11-27",
+          "price": 499.99,
+          "store": "Central Computers (in store)",
+          "retailers": 5,
+          "sourceWeek": "2026-W48"
+        }
+      }
+    ]
+  }
+]
